@@ -191,7 +191,7 @@ The execution process involves:
 
 1. Configure the required environment variables using the provided `.env.example` templates.
 2. Start the PostgreSQL warehouse container.
-3. Initialize the PostgreSQL warehouse using the SQL script in the `sql/` directory.
+3. Initialize the PostgreSQL warehouse using the SQL script in the `src/warehouse/` directory.
 4. Start the Apache Airflow services.
 5. Access the Airflow web interface.
 6. Trigger the `movex_pipeline` DAG manually.
