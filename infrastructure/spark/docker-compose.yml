@@ -1,0 +1,15 @@
+services:
+  spark-job:
+    build:
+      context: ../..
+      dockerfile: infrastructure/spark/Dockerfile
+
+    image: movex-spark:glue6.0
+
+    working_dir: /home/hadoop/workspace
+
+    volumes:
+      - ../..:/home/hadoop/workspace
+
+    environment:
+      PYTHONPATH: /home/hadoop/workspace/src

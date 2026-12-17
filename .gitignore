@@ -1,0 +1,42 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Generated data
+data/
+
+# Airflow runtime files
+infrastructure/airflow/logs/
+infrastructure/airflow/config/
+infrastructure/airflow/plugins/
+
+# Local development
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Spark and database artifacts
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Accidental local artifacts
+--entrypoint
+
+# Archived development files
+Archieve/
